@@ -24,7 +24,7 @@ The checkerboard is only in the preview. Your roster stays in the browser tab. K
 
 ![Six Studio designs](Studio-cover.png)
 
-Need 4K UHD, right-side placement or additional designs? Studio adds all three, with six designs in total. Planned price is US$12 per organization, one time. [Express interest in Studio](https://github.com/rainman80s/roster-thirds/issues/new?title=Studio%20interest&body=I%27d%20like%20a%20launch%20update%20here.) to get a launch update in the issue. Issues are public. Please keep names, contact details and payment information out of them.
+[Get Roster Thirds Studio for US$12](https://payhip.com/b/8RnQ0) — one payment covers your organization and its volunteers. Studio adds 4K UHD, right-side placement and six designs in total.
 
 ## Usage
 You may use the free edition and its exported graphics in personal and commercial productions. The bundled JSZip library is used under its MIT license. See JSZip-LICENSE.txt. Independent project, unaffiliated with OBS or Renewed Vision.
