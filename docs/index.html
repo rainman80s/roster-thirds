@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lower Third Generator: Paste a List, Get Transparent PNGs</title><meta name="description" content="Free lower third generator for a whole speaker list. Paste names and roles, then download a numbered ZIP of transparent 1080p PNGs for OBS or ProPresenter.">
+<link rel="canonical" href="https://rainman80s.github.io/roster-thirds/"><link rel="stylesheet" href="./site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23132038' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23bafa82' d='M4 18h4v10H4zM10 18h18v10H10z'/%3E%3C/svg%3E">
+<meta property="og:type" content="website"><meta property="og:title" content="Lower Third Generator: Paste a List, Get Transparent PNGs"><meta property="og:description" content="Free lower third generator for a whole speaker list. Paste names and roles, then download a numbered ZIP of transparent 1080p PNGs for OBS or ProPresenter."><meta property="og:url" content="https://rainman80s.github.io/roster-thirds/"><meta property="og:image" content="https://rainman80s.github.io/roster-thirds/studio-designs.png"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Roster Thirds", "url": "https://rainman80s.github.io/roster-thirds/", "applicationCategory": "MultimediaApplication", "operatingSystem": "Any", "browserRequirements": "Desktop Chrome recommended", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script></head><body>
+<header class="wrap top"><a class="brand" href="./">Roster Thirds</a><nav aria-label="Main"><a href="./" aria-current=page>Free tool</a><a href="./lower-thirds-from-excel/">From a spreadsheet</a><a href="./add-lower-thirds-in-obs/">OBS</a><a href="./propresenter-lower-thirds/">ProPresenter</a></nav></header>
+<main class="wrap">
+<div class="third"><h1>Paste a speaker list. Get every lower third.</h1><p>Free transparent PNGs for OBS, ProPresenter and video editors.</p></div>
+<div class="tool"><div>
+<label for="names">Names and roles</label>
+<textarea id="names" spellcheck="false" aria-describedby="hint">Jordan Ellis | Guest Speaker
+Amara Chen | Worship Director
+Sam Rivera | Host</textarea>
+<p id="hint">One person per line, as Name | Role. You can also paste two columns straight from Excel or Google Sheets.</p>
+<select id="styleBox" hidden><option>Signal</option></select>
+<div class="pair"><div><label for="accent">Accent</label><input type="color" id="accent" value="#bafa82"></div><div><label for="ink">Panel</label><input type="color" id="ink" value="#132038"></div></div>
+</div><div>
+<canvas id="screen" width="1920" height="1080" role="img" aria-label="Preview of the selected lower third"></canvas>
+<div class="pair"><button id="prev" aria-label="Previous speaker">←</button><select id="who" class="wide" aria-label="Speaker to preview"></select><button id="next" aria-label="Next speaker">→</button></div>
+<div class="pair"><button id="one">Save this PNG</button><button id="batch">Download all as ZIP</button></div>
+<p id="status" role="status"></p>
+</div></div>
+<p>Your list is processed in this browser tab and is not uploaded. No account or watermark.</p>
+
+<h2>What you get</h2>
+<p>Each person becomes one 1920 × 1080 PNG with a transparent background. The name sits in the lower left, so the file lines up when you place it at full frame over your camera. Files are numbered in list order, such as <code>001-Jordan-Ellis.png</code>.</p>
+<ul>
+<li>Up to 100 people per export. For a longer list, run it in groups. Numbering restarts at 001 for each group.</li>
+<li>Still images only. For animated graphics, or names that change during the show, a <a href="lower-thirds-from-excel/#compare">live graphics tool</a> is a better fit.</li>
+<li>Very long names and titles are squeezed to fit, so step through the preview before exporting.</li>
+</ul>
+<p>Preparing for a venue with unreliable internet? <a href="https://github.com/rainman80s/roster-thirds/releases/latest/download/Roster-Thirds-Free.zip">Download the offline version</a>, unzip it and open the HTML file in desktop Chrome.</p>
+
+<h2>Put them on screen</h2>
+<ul>
+<li><a href="add-lower-thirds-in-obs/">Add lower thirds in OBS</a>, one at a time or as a slideshow with hotkeys.</li>
+<li><a href="propresenter-lower-thirds/">Use lower thirds in ProPresenter 7</a> without clearing your lyrics.</li>
+<li><a href="lower-thirds-from-excel/">Turn an Excel or CSV file into lower thirds</a>, and see how other bulk methods compare.</li>
+</ul>
+
+<h2>Studio: six designs, 4K and right-side placement</h2>
+<img class="shot" src="studio-designs.png" width="1600" height="1000" loading="lazy" alt="The six Studio lower third designs: Signal, Offset, Editorial, Ribbon, Index and Horizon">
+<div class="scroll"><table><thead><tr><th></th><th>Free</th><th>Studio</th></tr></thead><tbody>
+<tr><th>Designs</th><td>1</td><td>6</td></tr><tr><th>Size</th><td>1920 × 1080</td><td>1920 × 1080 and 3840 × 2160</td></tr><tr><th>Position</th><td>Left</td><td>Left or right</td></tr><tr><th>Batch ZIP export</th><td>Yes</td><td>Yes</td></tr><tr><th>Custom colors</th><td>Yes</td><td>Yes</td></tr><tr><th>Price</th><td>$0</td><td>US$12 once per organization</td></tr></tbody></table></div>
+<p>Studio is a download that runs offline in desktop Chrome. One payment covers your organization and its production volunteers.</p>
+<p><a class="buy" href="https://payhip.com/b/8RnQ0">Get Studio for $12</a></p>
+</main>
+<div class="wrap"><footer><p>Roster Thirds is made by CueFoundry. <a href="https://github.com/rainman80s/roster-thirds">GitHub</a> · <a href="https://github.com/rainman80s/roster-thirds/issues">Report a problem</a> · <a href="https://payhip.com/CueFoundry">Store</a></p><p>Independent project, not affiliated with OBS or Renewed Vision.</p></footer></div>
+<script src="jszip.min.js"></script><script src="tool.js"></script></body></html>

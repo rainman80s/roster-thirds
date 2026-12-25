@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Make Lower Thirds from Excel or CSV in Bulk</title><meta name="description" content="Turn a spreadsheet of names and titles into a batch of transparent lower third PNGs, with a sample CSV and a comparison of Photoshop, Canva and H2R Graphics.">
+<link rel="canonical" href="https://rainman80s.github.io/roster-thirds/lower-thirds-from-excel/"><link rel="stylesheet" href="../site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23132038' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23bafa82' d='M4 18h4v10H4zM10 18h18v10H10z'/%3E%3C/svg%3E">
+<meta property="og:type" content="website"><meta property="og:title" content="How to Make Lower Thirds from Excel or CSV in Bulk"><meta property="og:description" content="Turn a spreadsheet of names and titles into a batch of transparent lower third PNGs, with a sample CSV and a comparison of Photoshop, Canva and H2R Graphics."><meta property="og:url" content="https://rainman80s.github.io/roster-thirds/lower-thirds-from-excel/"><meta property="og:image" content="https://rainman80s.github.io/roster-thirds/studio-designs.png"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "How to Make Lower Thirds from Excel or CSV in Bulk", "description": "Turn a spreadsheet of names and titles into a batch of transparent lower third PNGs, with a sample CSV and a comparison of Photoshop, Canva and H2R Graphics.", "url": "https://rainman80s.github.io/roster-thirds/lower-thirds-from-excel/", "datePublished": "2026-12-25", "author": {"@type": "Organization", "name": "CueFoundry"}}</script></head><body>
+<header class="wrap top"><a class="brand" href="../">Roster Thirds</a><nav aria-label="Main"><a href="../">Free tool</a><a href="../lower-thirds-from-excel/" aria-current=page>From a spreadsheet</a><a href="../add-lower-thirds-in-obs/">OBS</a><a href="../propresenter-lower-thirds/">ProPresenter</a></nav></header>
+<main class="wrap"><div class="guide">
+<div class="third"><h1>How to Make Lower Thirds from Excel or CSV in Bulk</h1></div>
+<p>Put names in one column and roles in the next, copy both columns, and paste them into the <a href="../">free generator</a>. It makes one transparent PNG per row and downloads them together.</p>
+<h2>From spreadsheet to PNGs</h2>
+<ol>
+<li><strong>Set up two columns.</strong> Name goes first and role goes second. To practice, use this <a href="../sample-roster.csv" download>sample CSV</a>.</li>
+<li><strong>Open the CSV in Excel, Numbers or Google Sheets.</strong> Pasting raw comma-separated text won't split the columns, because commas often appear inside titles.</li>
+<li><strong>Select the cells without the header row</strong> and copy them. If you include the header, you'll get a graphic that says “Name”.</li>
+<li><strong>Paste into the generator</strong>, replacing the sample names, then choose your colors.</li>
+<li><strong>Step through every name.</strong> Look for squeezed titles, extra spaces and missing roles.</li>
+<li><strong>Download the ZIP and extract it</strong> before importing the images anywhere.</li>
+</ol>
+<div class="scroll"><table><thead><tr><th>Name</th><th>Role</th><th>File you get</th></tr></thead><tbody><tr><td>Jordan Ellis</td><td>Guest Speaker</td><td>001-Jordan-Ellis.png</td></tr><tr><td>Amara Chen</td><td>Worship Director</td><td>002-Amara-Chen.png</td></tr><tr><td>Sam Rivera</td><td>Host</td><td>003-Sam-Rivera.png</td></tr></tbody></table></div>
+<div class="frame"><img src="../sample-lower-third.png" width="1920" height="1080" loading="lazy" alt="Exported lower third reading Jordan Ellis, Guest Speaker, placed over a plain background"></div>
+<h2>Clean up the sheet first</h2>
+<ul>
+<li>If first and last names are in separate columns, join them in a new column with <code>=A2&amp;" "&amp;B2</code>.</li>
+<li>Use <code>=TRIM(A2)</code> to remove stray spaces.</li>
+<li>Sort rows into the order people will appear. The file numbers follow that order.</li>
+<li>Split a list of more than 100 into groups, and extract each ZIP into its own folder.</li>
+</ul>
+<h2 id="compare">Other ways to do it</h2>
+<p>PNGs work well when names are settled before the event. If names change during the show, connect a live graphics tool to your sheet instead.</p>
+<div class="scroll"><table><thead><tr><th>Method</th><th>Choose it when</th><th>Know before you start</th></tr></thead><tbody>
+<tr><th>Roster Thirds</th><td>You need a still PNG for every person</td><td>Fixed designs, no animation, 100 names per export</td></tr>
+<tr><th>Photoshop data sets</th><td>You already have a custom design in Photoshop</td><td>You define variables first. The bulk export produces PSD files, so making PNGs takes another step. <a href="https://helpx.adobe.com/photoshop/using/creating-data-driven-graphics.html">Adobe's guide</a></td></tr>
+<tr><th>Canva Bulk Create</th><td>Your team's design is already in Canva</td><td>Bulk Create and transparent downloads depend on your plan. <a href="https://www.canva.com/help/bulk-create-from-sheets/">Canva's guide</a></td></tr>
+<tr><th>H2R Graphics</th><td>You want to pick a row from Google Sheets during a live show</td><td>It's a separate live graphics app to set up. <a href="https://www.h2r.graphics/docs/control/google-sheets/">H2R's guide</a></td></tr>
+</tbody></table></div>
+<p>Next: <a href="../add-lower-thirds-in-obs/">add the PNGs to OBS</a> or <a href="../propresenter-lower-thirds/">use them in ProPresenter</a>.</p>
+<div class="end"><h2>Make the graphics</h2><p>Paste your names into the <a href="../">free lower third generator</a> and export the whole list as transparent PNGs.</p></div></div></main>
+<div class="wrap"><footer><p>Roster Thirds is made by CueFoundry. <a href="https://github.com/rainman80s/roster-thirds">GitHub</a> · <a href="https://github.com/rainman80s/roster-thirds/issues">Report a problem</a> · <a href="https://payhip.com/CueFoundry">Store</a></p><p>Independent project, not affiliated with OBS or Renewed Vision.</p></footer></div>
+</body></html>

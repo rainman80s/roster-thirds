@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Add Lower Thirds in OBS (PNG, Text or Plugin)</title><meta name="description" content="Add a transparent PNG lower third in OBS, switch between speakers with hotkeys, and fix black boxes, wrong sizes and hidden graphics.">
+<link rel="canonical" href="https://rainman80s.github.io/roster-thirds/add-lower-thirds-in-obs/"><link rel="stylesheet" href="../site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23132038' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23bafa82' d='M4 18h4v10H4zM10 18h18v10H10z'/%3E%3C/svg%3E">
+<meta property="og:type" content="website"><meta property="og:title" content="How to Add Lower Thirds in OBS (PNG, Text or Plugin)"><meta property="og:description" content="Add a transparent PNG lower third in OBS, switch between speakers with hotkeys, and fix black boxes, wrong sizes and hidden graphics."><meta property="og:url" content="https://rainman80s.github.io/roster-thirds/add-lower-thirds-in-obs/"><meta property="og:image" content="https://rainman80s.github.io/roster-thirds/studio-designs.png"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "How to Add Lower Thirds in OBS (PNG, Text or Plugin)", "description": "Add a transparent PNG lower third in OBS, switch between speakers with hotkeys, and fix black boxes, wrong sizes and hidden graphics.", "url": "https://rainman80s.github.io/roster-thirds/add-lower-thirds-in-obs/", "datePublished": "2026-12-25", "author": {"@type": "Organization", "name": "CueFoundry"}}</script></head><body>
+<header class="wrap top"><a class="brand" href="../">Roster Thirds</a><nav aria-label="Main"><a href="../">Free tool</a><a href="../lower-thirds-from-excel/">From a spreadsheet</a><a href="../add-lower-thirds-in-obs/" aria-current=page>OBS</a><a href="../propresenter-lower-thirds/">ProPresenter</a></nav></header>
+<main class="wrap"><div class="guide">
+<div class="third"><h1>How to Add Lower Thirds in OBS (PNG, Text or Plugin)</h1></div>
+<p>For a few speakers, add each transparent PNG as an Image source above your camera and show it with the eye icon. For a longer running order, use one Image Slide Show source and step through it with hotkeys.</p>
+<h2>Add one lower third</h2>
+<ol>
+<li>In the scene with your camera, select <strong>+</strong> under Sources and choose <strong>Image</strong>.</li>
+<li>Name it after the speaker, then browse to the PNG.</li>
+<li>Drag the image <strong>above the camera</strong> in the Sources list. Sources higher in the list appear in front.</li>
+<li>Open Edit Transform with <strong>Ctrl+E</strong>, or <strong>Cmd+E</strong> on a Mac. A full-frame lower third should sit at position 0, 0 and fill the canvas.</li>
+<li>Use the eye icon to show and hide it.</li>
+</ol>
+<div class="scroll"><table><thead><tr><th>Sources list, top to bottom</th><th>What it does</th></tr></thead><tbody><tr><td>001-Jordan-Ellis (Image)</td><td>In front, transparent except for the name</td></tr><tr><td>Camera</td><td>Behind the name</td></tr></tbody></table></div>
+<h2>Switch between many speakers</h2>
+<ol>
+<li>Add an <strong>Image Slide Show</strong> source above the camera.</li>
+<li>Add your PNGs, then check that they're listed in speaking order.</li>
+<li>Change the slide mode from automatic to manual. Otherwise it moves on by itself every 8 seconds by default.</li>
+<li>In <strong>Settings → Hotkeys</strong>, find the slideshow's name and assign keys for next and previous slide.</li>
+<li>Assign show and hide hotkeys for the same source, so you can clear one name before bringing up the next.</li>
+</ol>
+<p>Run the whole list in Studio Mode or a test recording before you go live.</p>
+<h2>What size should an OBS lower third be?</h2>
+<p>Match the PNG to your canvas, which you'll find under <strong>Settings → Video → Base (Canvas) Resolution</strong>. For most streams that's 1920 × 1080. A full-frame PNG already has the name in position, so you don't have to place each one by hand. If your canvas is 3840 × 2160, a 1080p file will be scaled up and look softer than a 4K one.</p>
+<h2>Fix common problems</h2>
+<h3>There's a black or white box behind the name</h3><p>The file has lost its transparency. Use the original PNG, not a JPEG or a screenshot of it.</p>
+<h3>The lower third doesn't appear</h3><p>Check that it's above the camera, its eye icon is on, and it's in the scene you're viewing.</p>
+<h3>It's too small, or off to one side</h3><p>Right-click the source and choose <strong>Transform → Fit to screen</strong>. Don't crop the empty area, because it holds the name in position.</p>
+<h3>The image is missing after moving computers</h3><p>OBS links to the file on disk. Keep the PNG folder in a permanent place and copy it along with your scene collection.</p>
+<h2>PNG, text source or plugin?</h2>
+<div class="scroll"><table><thead><tr><th>Method</th><th>Best for</th><th>Trade-off</th></tr></thead><tbody>
+<tr><th>PNG</th><td>Names known in advance and a consistent look</td><td>A spelling change means exporting that file again</td></tr>
+<tr><th>OBS text source</th><td>One or two names, or last-minute edits</td><td>You style and align the text and background yourself</td></tr>
+<tr><th><a href="https://obsproject.com/forum/resources/animated-lower-thirds-with-dockable-control-panel.1057/">Animated Lower Thirds</a></th><td>Motion and a control panel inside OBS</td><td>More to set up. It's a free add-on.</td></tr>
+</tbody></table></div>
+<p>OBS references: <a href="https://obsproject.com/kb/image-sources">Image sources</a> and <a href="https://obsproject.com/kb/sources-guide">Sources guide</a>. Labels can vary slightly between versions.</p>
+<div class="end"><h2>Make the graphics</h2><p>Paste your names into the <a href="../">free lower third generator</a> and export the whole list as transparent PNGs.</p></div></div></main>
+<div class="wrap"><footer><p>Roster Thirds is made by CueFoundry. <a href="https://github.com/rainman80s/roster-thirds">GitHub</a> · <a href="https://github.com/rainman80s/roster-thirds/issues">Report a problem</a> · <a href="https://payhip.com/CueFoundry">Store</a></p><p>Independent project, not affiliated with OBS or Renewed Vision.</p></footer></div>
+</body></html>

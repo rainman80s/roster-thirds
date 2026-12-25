@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProPresenter 7 Lower Thirds: Props, Media and PNGs</title><meta name="description" content="Show transparent PNG lower thirds in ProPresenter 7 using Props, understand layer order, and fix names that disappear or cover the wrong thing.">
+<link rel="canonical" href="https://rainman80s.github.io/roster-thirds/propresenter-lower-thirds/"><link rel="stylesheet" href="../site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23132038' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23bafa82' d='M4 18h4v10H4zM10 18h18v10H10z'/%3E%3C/svg%3E">
+<meta property="og:type" content="website"><meta property="og:title" content="ProPresenter 7 Lower Thirds: Props, Media and PNGs"><meta property="og:description" content="Show transparent PNG lower thirds in ProPresenter 7 using Props, understand layer order, and fix names that disappear or cover the wrong thing."><meta property="og:url" content="https://rainman80s.github.io/roster-thirds/propresenter-lower-thirds/"><meta property="og:image" content="https://rainman80s.github.io/roster-thirds/studio-designs.png"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "ProPresenter 7 Lower Thirds: Props, Media and PNGs", "description": "Show transparent PNG lower thirds in ProPresenter 7 using Props, understand layer order, and fix names that disappear or cover the wrong thing.", "url": "https://rainman80s.github.io/roster-thirds/propresenter-lower-thirds/", "datePublished": "2026-12-25", "author": {"@type": "Organization", "name": "CueFoundry"}}</script></head><body>
+<header class="wrap top"><a class="brand" href="../">Roster Thirds</a><nav aria-label="Main"><a href="../">Free tool</a><a href="../lower-thirds-from-excel/">From a spreadsheet</a><a href="../add-lower-thirds-in-obs/">OBS</a><a href="../propresenter-lower-thirds/" aria-current=page>ProPresenter</a></nav></header>
+<main class="wrap"><div class="guide">
+<div class="third"><h1>ProPresenter 7 Lower Thirds: Props, Media and PNGs</h1></div>
+<p>To show a speaker's name over whatever is already on screen, make the transparent PNG a <strong>Prop</strong>. Props sit above the slide layer and stay up until you clear them, so your lyrics or sermon notes can keep changing underneath.</p>
+<h2>Show a PNG as a Prop</h2>
+<ol>
+<li>Open the <strong>Props</strong> tab and select <strong>+</strong> to create a Prop.</li>
+<li>Add your PNG as an image and size it to fill the whole frame. The empty space around the name is transparent.</li>
+<li>Name the Prop after the speaker.</li>
+<li>Click the Prop to show it, and clear the Props layer to remove it.</li>
+<li>Check the audience or stream output, not only the operator's preview.</li>
+</ol>
+<p>One Prop per person is manageable for a Sunday service. For a conference with dozens of names, group them by session and delete old ones afterwards.</p>
+<h2>Which layer goes on top?</h2>
+<p>Renewed Vision lists the output layers in this order, from front to back:</p>
+<div class="scroll"><table><thead><tr><th>Layer</th><th>What it means for a name graphic</th></tr></thead><tbody>
+<tr><th>Mask</th><td>Can hide anything below it</td></tr><tr><th>Messages</th><td>Appears over Props</td></tr><tr><th>Props</th><td>Your lower third goes here</td></tr><tr><th>Announcements</th><td>Behind Props</td></tr><tr><th>Slide</th><td>Lyrics and sermon slides, behind Props</td></tr><tr><th>Media</th><td>Images and video backgrounds</td></tr><tr><th>Video Input</th><td>Your camera, at the back</td></tr></tbody></table></div>
+<h2>Prop, media or slide?</h2>
+<div class="scroll"><table><thead><tr><th>Method</th><th>Use it when</th><th>Watch for</th></tr></thead><tbody>
+<tr><th>Prop</th><td>The name must sit over lyrics, slides or video</td><td>It stays until cleared</td></tr>
+<tr><th>Foreground media</th><td>Nothing else needs to stay on screen</td><td>Triggering it can clear the active slide</td></tr>
+<tr><th>Background media</th><td>Rarely right for a name graphic</td><td>It replaces the current background and can be scaled differently</td></tr>
+<tr><th>Slide with a lower third Theme</th><td>You want to edit names as text inside ProPresenter</td><td>It uses the slide layer, so it replaces the current slide</td></tr></tbody></table></div>
+<p>To show lyrics full screen in the room but as lower thirds on the stream, you don't need PNGs. Use ProPresenter's own <a href="https://support.renewedvision.com/hc/en-us/articles/360041407174-Using-Looks-to-Show-Different-Screen-Content-in-ProPresenter">Looks</a> with a different Theme for each screen.</p>
+<h2>If your lower third isn't working</h2>
+<h3>It shows in the room but not on the stream</h3><p>Check the active Look. Each screen can have layers turned on or off, so make sure Props is on for the stream.</p>
+<h3>The lyrics disappear when the name comes up</h3><p>The PNG was probably triggered as foreground media. Use a Prop.</p>
+<h3>The name is stretched or in the wrong place</h3><p>Fit the image to the full frame, and use a PNG with the same shape as the screen. A 16:9 graphic won't line up on an ultrawide display.</p>
+<h3>There's black instead of the camera</h3><p>If the camera is mixed in a separate switcher, ProPresenter has to send transparency to it as a key signal. See Renewed Vision's <a href="https://support.renewedvision.com/hc/en-us/articles/18435523006739-Alpha-Keying-in-ProPresenter">alpha keying guide</a>.</p>
+<h3>The PNG won't import correctly</h3><p>ProPresenter needs images in RGB color. Export the artwork again as an RGB PNG.</p>
+<p>This guide follows Renewed Vision's documentation for <a href="https://support.renewedvision.com/hc/en-us/articles/13634000690323-ProPresenter-Output-Layers">output layers</a> and <a href="https://support.renewedvision.com/hc/en-us/articles/360058902173-What-file-types-work-with-ProPresenter">file types</a>. Menus differ between versions, so rehearse on your own system before a service.</p>
+<div class="end"><h2>Make the graphics</h2><p>Paste your names into the <a href="../">free lower third generator</a> and export the whole list as transparent PNGs.</p></div></div></main>
+<div class="wrap"><footer><p>Roster Thirds is made by CueFoundry. <a href="https://github.com/rainman80s/roster-thirds">GitHub</a> · <a href="https://github.com/rainman80s/roster-thirds/issues">Report a problem</a> · <a href="https://payhip.com/CueFoundry">Store</a></p><p>Independent project, not affiliated with OBS or Renewed Vision.</p></footer></div>
+</body></html>
